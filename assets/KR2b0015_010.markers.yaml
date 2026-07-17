@@ -27,6 +27,7 @@ markers:
   - {type: indent, offset: 9, content: 　, id: KR2b0015_krp_010-bkkind5}
   - {type: punctuation, offset: 12, content: (, id: KR2b0015_krp_010-bkkpn1}
   - {type: variant, offset: 12, length: 8, content: 赤奮若凡七十三年, WYG: ''}
+  - {type: voice, offset: 12, length: 17, name: note, id: n1}
   - {type: punctuation, offset: 20, content: /, id: KR2b0015_krp_010-bkkpn2}
   - {type: substitution, offset: 22, original: 䝉, replacement: 蒙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-4689}}
   - {type: substitution, offset: 27, original: 强, replacement: 強, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17538}}
@@ -2546,4 +2547,4 @@ markers:
       ', id: KR2b0015_krp_010-bkkkrnewl497}
   - {type: variant, offset: 8051, length: 0, content: '', WYG: 資治通鑑外紀卷十}
   back: []
-hash: sha256:57415e699100fc6518a8b9bc7120b3cffa613b8ec22baa1d45797b7280f7ed4d
+hash: sha256:d2cef14fb7eff297af9a4b08599d54921be9882d74df7d8e613dbf170738a8ca

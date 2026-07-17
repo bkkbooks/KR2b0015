@@ -24,6 +24,7 @@ markers:
   - {type: variant, offset: 6, length: 0, content: '', WYG: 恕編}
   - {type: punctuation, offset: 9, content: (, id: KR2b0015_krp_004-bkkpn1}
   - {type: variant, offset: 9, length: 0, content: '', WYG: 起重光恊洽盡屠維大}
+  - {type: voice, offset: 9, length: 18, name: note, id: n1}
   - {type: punctuation, offset: 18, content: /, id: KR2b0015_krp_004-bkkpn2}
   - {type: variant, offset: 18, length: 9, content: 起重光恊洽盡屠維大, WYG: ''}
   - {type: substitution, offset: 21, original: 恊, replacement: 協, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19819}}
@@ -4384,4 +4385,4 @@ markers:
 
       ', id: KR2b0015_krp_004-bkkkrnewl880}
   back: []
-hash: sha256:910c72dddab9a12bba753dbf445184e71dde8a3041ce51fd0714c6ef89ec8091
+hash: sha256:a63cdb595ac15bc660de695df99ae3f00a056368c07b677419d9837e267b617f

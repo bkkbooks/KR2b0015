@@ -27,6 +27,7 @@ markers:
   - {type: indent, offset: 9, content: 　, id: KR2b0015_krp_007-bkkind5}
   - {type: punctuation, offset: 12, content: (, id: KR2b0015_krp_007-bkkpn1}
   - {type: variant, offset: 12, length: 8, content: 大荒落凡五十二年, WYG: ''}
+  - {type: voice, offset: 12, length: 17, name: note, id: n1}
   - {type: punctuation, offset: 20, content: /, id: KR2b0015_krp_007-bkkpn2}
   - {type: punctuation, offset: 29, content: ), id: KR2b0015_krp_007-bkkpn3}
   - {type: 'kr:newline', offset: 29, content: '
@@ -3546,4 +3547,4 @@ markers:
       ', id: KR2b0015_krp_007-bkkkrnewl693}
   - {type: page-break, offset: 11905, content: '', id: KR2b0015_WYG_015-39a}
   back: []
-hash: sha256:34a2fe0098640b560aae793808c52e25d762c713e34dac7fd4cadaf4f5e01d63
+hash: sha256:d324d32e30291de513618044c3594dcf43baf52ab3ef000dfebc799815cc79dc

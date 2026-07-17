@@ -27,6 +27,7 @@ markers:
   - {type: indent, offset: 9, content: 　, id: KR2b0015_krp_006-bkkind5}
   - {type: punctuation, offset: 12, content: (, id: KR2b0015_krp_006-bkkpn1}
   - {type: variant, offset: 12, length: 0, content: '', WYG: 起昭陽單閼盡屠維}
+  - {type: voice, offset: 12, length: 16, name: note, id: n1}
   - {type: punctuation, offset: 20, content: /, id: KR2b0015_krp_006-bkkpn2}
   - {type: variant, offset: 20, length: 8, content: 起昭陽單閼盡屠維, WYG: ''}
   - {type: punctuation, offset: 28, content: ), id: KR2b0015_krp_006-bkkpn3}
@@ -2771,6 +2772,7 @@ markers:
   - {type: variant, offset: 8844, length: 1, content: 第, WYG: ''}
   - {type: punctuation, offset: 8846, content: (, id: KR2b0015_krp_006-bkkpn4}
   - {type: variant, offset: 8846, length: 1, content: 終, WYG: ''}
+  - {type: voice, offset: 8846, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 8847, content: ), id: KR2b0015_krp_006-bkkpn5}
   - {type: 'kr:newline', offset: 8847, content: '
 
@@ -2784,4 +2786,4 @@ markers:
 
       ', id: KR2b0015_krp_006-bkkkrnewl534}
   back: []
-hash: sha256:6b8b00b56b07fac56797132c0f4912ac8a27f1509e80a91f91938356113a9e96
+hash: sha256:c27c2ea04cdbd2a3893a2d223d14778758dede5092341c1ea0fe0e2642558ef0
